@@ -1,0 +1,13 @@
+{
+  "tag": "v0.7.3",
+  "title": "Memora v0.7.3",
+  "apkUrl": "https://muse.ai/files/1571810992673399/4412325639097432/fw2logjuwj2jfh3ypwmt20r3/memora-v0.7.3-release.apk",
+  "versionCode": 17,
+  "versionName": "0.7.3",
+  "apkAsset": "memora-v0.7.3-release.apk",
+  "sha256": "a6c167ed5f9b84ccd00e435587607d800c544c7abe5790ff5538066cf90986ea",
+  "notes": "New minimal pinwheel icon: four soft gradient petals on white, no letter, no text. Splash, loading screen and in-app logo match the new icon. No other changes.",
+  "mandatory": false,
+  "minVersionCode": 0,
+  "releaseNotes": "# Memora v0.7.3\n\nNew minimal pinwheel icon \u2014 four soft gradient petals (blue, violet,\npink, orange) meeting at the centre on white. No letter, no text.\nThe splash screen, loading screen and in-app logo now match the new\nicon. No other changes in this release.\n\n## Install / update\n\n- Already on v0.7.2? Memora will notify you in-app (bell dot +\n  \"Update available\"), or check manually in **More \u2192 App update**,\n  then tap **Download & Install**. Login, vault and data stay.\n- First install: download `memora-v0.7.3-release.apk` below and\n  allow \"Install unknown apps\" for your browser/file manager.\n  Android may show a Play Protect warning because Memora is not\n  from the Play Store.\n\n## Please remember\n\n- Each person uses their **own** Telegram account, their **own**\n  api_id/api_hash (from my.telegram.org) and their **own**\n  encryption password. Never share these with anyone.\n- Keep your encryption password safe. If you forget it, your\n  encrypted backups **cannot be recovered**.\n- Backups are encrypted on your phone before upload, so Telegram\n  only ever sees random `.enc` files.\n\nSHA-256: `a6c167ed5f9b84ccd00e435587607d800c544c7abe5790ff5538066cf90986ea`\n"
+}
