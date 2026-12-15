@@ -1,0 +1,33 @@
+name: Auto Release
+on:
+  push:
+    paths:
+      - 'release-request.json'
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read request
+        id: req
+        run: |
+          echo "tag=$(jq -r .tag release-request.json)" >> "$GITHUB_OUTPUT"
+          echo "title=$(jq -r .title release-request.json)" >> "$GITHUB_OUTPUT"
+          echo "apk=$(jq -r .apkAsset release-request.json)" >> "$GITHUB_OUTPUT"
+      - name: Download APK and verify hash
+        run: |
+          curl -fL "$(jq -r .apkUrl release-request.json)" -o "$(jq -r .apkAsset release-request.json)"
+          echo "$(jq -r .sha256 release-request.json)  $(jq -r .apkAsset release-request.json)" | sha256sum -c -
+          jq '{versionCode, versionName, apkAsset, sha256, notes, mandatory, minVersionCode}' release-request.json > update.json
+          jq -r .releaseNotes release-request.json > notes.md
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "${{ steps.req.outputs.tag }}" \
+            "${{ steps.req.outputs.apk }}" update.json \
+            --title "${{ steps.req.outputs.title }}" \
+            --notes-file notes.md
+            
