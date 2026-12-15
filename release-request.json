@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.6",
-  "title": "Memora v0.7.6",
-  "apkUrl": "https://muse.ai/files/1571810992673399/2995227647527618/zkfvmfy4trc8zixntwvt8hyq/memora-v0.7.6-release.apk",
+  "tag": "v0.7.7",
+  "title": "Memora v0.7.7",
+  "apkUrl": "https://muse.ai/files/1571810992673399/3985389678268504/wx60tgshv0k5gpce1vrvvmjv/memora-v0.7.7-release.apk",
   "apkSize": 21690755,
-  "releaseNotes": "# Memora v0.7.6\n\nInstant startup, Google-Photos style.\n\n- Home now renders immediately from the on-device cache while\n  Telegram connects in the background \u2014 the app no longer waits\n  for login, a full media scan, or a document scan before showing\n  your photos.\n- The branded loading screen is now just a brief splash (about a\n  quarter second) on warm starts instead of an 800 ms minimum\n  that lasted until every scan finished.\n- Library refresh happens quietly after the first frame and only\n  redraws if something actually changed, so there is no blank or\n  skeleton flash.\n- Cloud previews decrypt lazily as they scroll into view instead\n  of all at launch, and unchanged library rows are no longer\n  rewritten to the database on every scan.\n\nNo feature or UI changes otherwise; pinwheel icon, compact home\nand one-screen More tab stay.\n\n## Install / update\n\n- Already on v0.7.4/v0.7.5? Memora will notify you in-app (bell\n  dot + \"Update available\"), or check manually in\n  **More \u2192 App update**, then tap **Download & Install**.\n  Login, vault and data stay.\n- First install: download `memora-v0.7.6-release.apk` below and\n  allow \"Install unknown apps\" for your browser/file manager.\n  Android may show a Play Protect warning because Memora is not\n  from the Play Store.\n\n## Please remember\n\n- Each person uses their **own** Telegram account, their **own**\n  api_id/api_hash (from my.telegram.org) and their **own**\n  encryption password. Never share these with anyone.\n- Keep your encryption password safe. If you forget it, your\n  encrypted backups **cannot be recovered**.\n- Backups are encrypted on your phone before upload, so Telegram\n  only ever sees random `.enc` files.\n\nSHA-256: `a2607b0afeb774664994a8efdc07d44c937862b22a0ffd28a85d0d643020571b`\n",
-  "versionCode": 20,
-  "versionName": "0.7.6",
-  "apkAsset": "memora-v0.7.6-release.apk",
-  "sha256": "a2607b0afeb774664994a8efdc07d44c937862b22a0ffd28a85d0d643020571b",
-  "notes": "Memora now opens instantly like Google Photos: your cached timeline shows immediately while Telegram connects and the library refreshes quietly in the background. No more long loading screen on warm starts.",
+  "releaseNotes": "# Memora v0.7.7\n\nNotch spacing, chip fix, logo-only start.\n\n- Proper edge-to-edge on every screen: the header photo still\n  bleeds behind the status bar, but the profile row, bell, gear\n  and all other controls now sit fully below the notch, and the\n  bottom navigation, viewer controls and sheets clear the gesture\n  bar. Status-bar icons match the theme (white on dark headers,\n  dark on light).\n- The \"Encrypted\" chip text was clipped at the bottom; it now has\n  room to breathe and is vertically centred.\n- No more branded loading screen: opening Memora shows just the\n  pinwheel logo for a moment, then your photos \u2014 startup was\n  already under a second since v0.7.6.\n\n## Install / update\n\n- Already on v0.7.4+? Memora will notify you in-app (bell dot +\n  \"Update available\"), or check manually in\n  **More \u2192 App update**, then tap **Download & Install**.\n  Login, vault and data stay.\n- First install: download `memora-v0.7.7-release.apk` below and\n  allow \"Install unknown apps\" for your browser/file manager.\n  Android may show a Play Protect warning because Memora is not\n  from the Play Store.\n\n## Please remember\n\n- Each person uses their **own** Telegram account, their **own**\n  api_id/api_hash (from my.telegram.org) and their **own**\n  encryption password. Never share these with anyone.\n- Keep your encryption password safe. If you forget it, your\n  encrypted backups **cannot be recovered**.\n- Backups are encrypted on your phone before upload, so Telegram\n  only ever sees random `.enc` files.\n\nSHA-256: `3676d9804c0eef163115a5b7db4840a8fef078fbbd4ae73cc7bf118ec46e37b4`\n",
+  "versionCode": 21,
+  "versionName": "0.7.7",
+  "apkAsset": "memora-v0.7.7-release.apk",
+  "sha256": "3676d9804c0eef163115a5b7db4840a8fef078fbbd4ae73cc7bf118ec46e37b4",
+  "notes": "Notch and status-bar spacing fixed on every screen, the Encrypted chip text is no longer clipped, and the loading screen is gone: just the pinwheel logo, then straight to your photos.",
   "mandatory": false,
   "minVersionCode": 0
 }
