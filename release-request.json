@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.12",
-  "title": "Memora v0.7.12",
-  "apkUrl": "https://muse.ai/files/1571810992673399/2250723065876808/ihw3fb6grhq8nt2h6kyl2p4o/memora-v0.7.12-release.apk",
+  "tag": "v0.7.13",
+  "title": "Memora v0.7.13",
+  "apkUrl": "https://muse.ai/files/1571810992673399/1531451872194406/pq84a5b5js9q64hp8jox0tn4/memora-v0.7.13-release.apk",
   "apkSize": 21723779,
-  "releaseNotes": "# Memora v0.7.12 \u2014 crash fix + smoothness\n\nInstalls over v0.7.11, keeping login, vault and data.\n\n- Cold start hardened: Telegram init, vault auto-unlock, backup\n  resume, update check and intro sheets now run after the home\n  screen is visible, each guarded so one failure cannot close\n  the app at open time.\n- Corrupt cache/database/manifest data now recovers or rebuilds\n  instead of crashing (self-healing DB migration, parser caps).\n- Smoother: tab switches no longer run database queries or file\n  walks on the UI thread, timeline/search results are cached and\n  debounced, grids prefetch with stable IDs, selection updates\n  only the tapped cell, avatar decodes sampled and cached.\n- New More > Diagnostics: if Memora ever closes unexpectedly,\n  the reason is saved on the phone and can be shared from there\n  (app version, phone model and technical error only \u2014 no\n  passwords, keys or photo contents). The next launch after a\n  crash offers to share it.\n- Android 15 background-backup time limit now pauses cleanly\n  and resumes on next open instead of being killed hard.\n",
-  "apkAsset": "memora-v0.7.12-release.apk",
+  "releaseNotes": "# Memora v0.7.13\n\nThumbnails fixed + instant bottom navigation.\n\n- Photo and video previews load again everywhere: home timeline,\n  Restore sections and pages, albums, Memories and the header.\n  (v0.7.12 accidentally never started thumbnail loading, so cells\n  stayed blank.)\n- Bottom navigation responds instantly: selection paints on tap,\n  tabs are kept alive for fast returns, no more laggy switches or\n  ghosted titles during transitions.\n- Thumbnail failures are counted in More > Diagnostics.\n\nInstalls over v0.7.12, keeping login, vault and data. Each person\nuses their own Telegram account, api_id/api_hash and encryption\npassword. If you forget your encryption password, encrypted\nbackups cannot be recovered.\n\nSHA-256: `fb083da58d6b36a23d301d322aef1ffd49ae6a961499c849b357c96c36c3fa71`\n",
+  "versionCode": 27,
+  "versionName": "0.7.13",
+  "apkAsset": "memora-v0.7.13-release.apk",
+  "sha256": "fb083da58d6b36a23d301d322aef1ffd49ae6a961499c849b357c96c36c3fa71",
+  "notes": "Thumbnails fixed: photo/video previews load again everywhere (home, Restore, albums). Bottom navigation responds instantly. Installs over v0.7.12 keeping login, vault and data.",
   "mandatory": false,
-  "minVersionCode": 0,
-  "notes": "Crash fix and smoothness update: cold start is hardened so one failure cannot close the app, tab switches and scrolling are smoother, and More > Diagnostics can share a crash log (no passwords or photo contents) if anything ever goes wrong.",
-  "sha256": "80118209a64f1f91e05d43adb83fe65139e6057c0440817bcfe0b2bea5bf187e",
-  "versionCode": 26,
-  "versionName": "0.7.12"
+  "minVersionCode": 0
 }
