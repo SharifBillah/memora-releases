@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.13",
-  "title": "Memora v0.7.13",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1531451872194406/pq84a5b5js9q64hp8jox0tn4/memora-v0.7.13-release.apk",
+  "tag": "v0.7.14",
+  "title": "Memora v0.7.14",
+  "apkUrl": "https://muse.ai/files/1571810992673399/2104767260231105/o8d4dtgkvxx6g950rham46y5/memora-v0.7.14-release.apk",
   "apkSize": 21723779,
-  "releaseNotes": "# Memora v0.7.13\n\nThumbnails fixed + instant bottom navigation.\n\n- Photo and video previews load again everywhere: home timeline,\n  Restore sections and pages, albums, Memories and the header.\n  (v0.7.12 accidentally never started thumbnail loading, so cells\n  stayed blank.)\n- Bottom navigation responds instantly: selection paints on tap,\n  tabs are kept alive for fast returns, no more laggy switches or\n  ghosted titles during transitions.\n- Thumbnail failures are counted in More > Diagnostics.\n\nInstalls over v0.7.12, keeping login, vault and data. Each person\nuses their own Telegram account, api_id/api_hash and encryption\npassword. If you forget your encryption password, encrypted\nbackups cannot be recovered.\n\nSHA-256: `fb083da58d6b36a23d301d322aef1ffd49ae6a961499c849b357c96c36c3fa71`\n",
-  "versionCode": 27,
-  "versionName": "0.7.13",
-  "apkAsset": "memora-v0.7.13-release.apk",
-  "sha256": "fb083da58d6b36a23d301d322aef1ffd49ae6a961499c849b357c96c36c3fa71",
-  "notes": "Thumbnails fixed: photo/video previews load again everywhere (home, Restore, albums). Bottom navigation responds instantly. Installs over v0.7.12 keeping login, vault and data.",
+  "releaseNotes": "# Memora v0.7.14\n\nInstant photo opening, local and cloud.\n\n- Tapping any photo shows it immediately: the preview from the grid\n  appears in the first frame and full quality swaps in behind it.\n  The long \"Loading photo...\" spinner is gone unless there is no\n  preview at all.\n- Cloud-only photos in Restore now show their preview instantly\n  while the full photo downloads and decrypts in the background.\n- Smoother swiping: neighbouring photos warm up ahead, and fast\n  swipes no longer start downloads for pages flashed past.\n- The viewer no longer ghosts over the grid when opening/closing.\n\nInstalls over v0.7.13, keeping login, vault and data. Each person\nuses their own Telegram account, api_id/api_hash and encryption\npassword. If you forget your encryption password, encrypted\nbackups cannot be recovered.\n\nSHA-256: `cf3063ab975737c05da0b201064cde906b63bbaf2ee8c0d8bd57a746c1795fca`\n",
+  "versionCode": 28,
+  "versionName": "0.7.14",
+  "apkAsset": "memora-v0.7.14-release.apk",
+  "sha256": "cf3063ab975737c05da0b201064cde906b63bbaf2ee8c0d8bd57a746c1795fca",
+  "notes": "Photos open instantly now, on-device and cloud: the preview you tap appears immediately and full quality swaps in behind it, no more long Loading photo spinner. Smoother swiping too. Installs over v0.7.13 keeping login, vault and data.",
   "mandatory": false,
   "minVersionCode": 0
 }
