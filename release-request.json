@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.14",
-  "title": "Memora v0.7.14",
-  "apkUrl": "https://muse.ai/files/1571810992673399/2104767260231105/o8d4dtgkvxx6g950rham46y5/memora-v0.7.14-release.apk",
+  "tag": "v0.7.15",
+  "title": "Memora v0.7.15",
+  "apkUrl": "https://muse.ai/files/1571810992673399/1369771655196989/38uti29en98fwsh9k0ch4dxh/memora-v0.7.15-release.apk",
   "apkSize": 21723779,
-  "releaseNotes": "# Memora v0.7.14\n\nInstant photo opening, local and cloud.\n\n- Tapping any photo shows it immediately: the preview from the grid\n  appears in the first frame and full quality swaps in behind it.\n  The long \"Loading photo...\" spinner is gone unless there is no\n  preview at all.\n- Cloud-only photos in Restore now show their preview instantly\n  while the full photo downloads and decrypts in the background.\n- Smoother swiping: neighbouring photos warm up ahead, and fast\n  swipes no longer start downloads for pages flashed past.\n- The viewer no longer ghosts over the grid when opening/closing.\n\nInstalls over v0.7.13, keeping login, vault and data. Each person\nuses their own Telegram account, api_id/api_hash and encryption\npassword. If you forget your encryption password, encrypted\nbackups cannot be recovered.\n\nSHA-256: `cf3063ab975737c05da0b201064cde906b63bbaf2ee8c0d8bd57a746c1795fca`\n",
-  "versionCode": 28,
-  "versionName": "0.7.14",
-  "apkAsset": "memora-v0.7.14-release.apk",
-  "sha256": "cf3063ab975737c05da0b201064cde906b63bbaf2ee8c0d8bd57a746c1795fca",
-  "notes": "Photos open instantly now, on-device and cloud: the preview you tap appears immediately and full quality swaps in behind it, no more long Loading photo spinner. Smoother swiping too. Installs over v0.7.13 keeping login, vault and data.",
+  "releaseNotes": "# Memora v0.7.15\n\nVideo Play tap crash fixed.\n\n- Tapping Play on a video before it finished preparing could crash\n  the app (the tap forwarded to itself in a loop). Fixed: the tap\n  is remembered and playback starts the moment the video is ready.\n- Same fix for audio; cloud-only video/audio still downloads and\n  decrypts when you tap Play, then plays.\n- Instant photo opening from v0.7.14 is unchanged.\n\nInstalls over v0.7.14, keeping login, vault and data. Each person\nuses their own Telegram account, api_id/api_hash and encryption\npassword. If you forget your encryption password, encrypted\nbackups cannot be recovered.\n\nSHA-256: `4b7b2b28fe8d13552fa13e4253fe65b97dc2438954b2d2e56926db3f6f364b50`\n",
+  "versionCode": 29,
+  "versionName": "0.7.15",
+  "apkAsset": "memora-v0.7.15-release.apk",
+  "sha256": "4b7b2b28fe8d13552fa13e4253fe65b97dc2438954b2d2e56926db3f6f364b50",
+  "notes": "Video Play tap crash fixed: tapping Play on a video (or audio) before it finished preparing could crash the app. Now the tap is remembered and playback starts as soon as the video is ready; cloud videos still download on Play. Instant photo opening from v0.7.14 unchanged. Installs over v0.7.14 keeping login, vault and data.",
   "mandatory": false,
   "minVersionCode": 0
 }
