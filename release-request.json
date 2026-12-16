@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.11",
-  "title": "Memora v0.7.11",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1501283415273885/y61dum4lzact4mbfgrdr5qef/memora-v0.7.11-release.apk",
+  "tag": "v0.7.12",
+  "title": "Memora v0.7.12",
+  "apkUrl": "https://muse.ai/files/1571810992673399/2250723065876808/ihw3fb6grhq8nt2h6kyl2p4o/memora-v0.7.12-release.apk",
   "apkSize": 21723779,
-  "releaseNotes": "# Memora v0.7.11\n\nRestore sections with dates, plus Share Memora.\n\n- Restore now opens on three sections \u2014 **Photos**, **Videos** and\n  **Documents** \u2014 each showing its item count, total size and a few\n  preview thumbnails (document type tiles for files).\n- Tap a section to open its own page: only that type, grouped under\n  date headers (newest first) with a floating date pill while\n  scrolling, so finding a backup by date is easy. Search inside the\n  section, long-press to select and delete, tap to view and restore \u2014\n  all as before.\n- Documents show their name, type, size and date on every tile.\n- Sync status and Sync / Generate previews stay compact on the\n  Restore main page; cached backups show immediately and fill in\n  progressively during sync.\n- New **Share Memora** option in More (and in About): sends the\n  public download link to a friend through the Android share sheet.\n  Each person still uses their own Telegram account and encryption\n  password \u2014 nothing of yours is shared.\n\n## Install / update\n\n- Already on v0.7.4+? Memora will notify you in-app (bell dot +\n  \"Update available\"), or check manually in\n  **More \u2192 App update**, then tap **Download & Install**.\n  Login, vault and data stay.\n- First install: download `memora-v0.7.11-release.apk` below and\n  allow \"Install unknown apps\" for your browser/file manager.\n  Android may show a Play Protect warning because Memora is not\n  from the Play Store.\n\n## Please remember\n\n- Each person uses their **own** Telegram account, their **own**\n  api_id/api_hash (from my.telegram.org) and their **own**\n  encryption password. Never share these with anyone.\n- Keep your encryption password safe. If you forget it, your\n  encrypted backups **cannot be recovered**.\n- Backups are encrypted on your phone before upload, so Telegram\n  only ever sees random `.enc` files.\n\nSHA-256: `6f23d8455f04a12d84a68f2b08a3bcc5d2da6ede19224971193da84805196488`\n",
-  "apkAsset": "memora-v0.7.11-release.apk",
+  "releaseNotes": "# Memora v0.7.12 \u2014 crash fix + smoothness\n\nInstalls over v0.7.11, keeping login, vault and data.\n\n- Cold start hardened: Telegram init, vault auto-unlock, backup\n  resume, update check and intro sheets now run after the home\n  screen is visible, each guarded so one failure cannot close\n  the app at open time.\n- Corrupt cache/database/manifest data now recovers or rebuilds\n  instead of crashing (self-healing DB migration, parser caps).\n- Smoother: tab switches no longer run database queries or file\n  walks on the UI thread, timeline/search results are cached and\n  debounced, grids prefetch with stable IDs, selection updates\n  only the tapped cell, avatar decodes sampled and cached.\n- New More > Diagnostics: if Memora ever closes unexpectedly,\n  the reason is saved on the phone and can be shared from there\n  (app version, phone model and technical error only \u2014 no\n  passwords, keys or photo contents). The next launch after a\n  crash offers to share it.\n- Android 15 background-backup time limit now pauses cleanly\n  and resumes on next open instead of being killed hard.\n",
+  "apkAsset": "memora-v0.7.12-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "Restore is now organised into Photos, Videos and Documents sections \u2014 tap one to browse that type grouped by date, so finding a backup is easy. Plus a Share Memora option in More to send the download link to friends.",
-  "sha256": "6f23d8455f04a12d84a68f2b08a3bcc5d2da6ede19224971193da84805196488",
-  "versionCode": 25,
-  "versionName": "0.7.11"
+  "notes": "Crash fix and smoothness update: cold start is hardened so one failure cannot close the app, tab switches and scrolling are smoother, and More > Diagnostics can share a crash log (no passwords or photo contents) if anything ever goes wrong.",
+  "sha256": "80118209a64f1f91e05d43adb83fe65139e6057c0440817bcfe0b2bea5bf187e",
+  "versionCode": 26,
+  "versionName": "0.7.12"
 }
