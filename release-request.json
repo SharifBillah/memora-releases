@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.18",
-  "title": "Memora v0.7.18",
-  "apkUrl": "https://muse.ai/files/1571810992673399/3122871291389581/hc8zacfj840zjva2uhrx3gsx/memora-v0.7.18-release.apk",
+  "tag": "v0.7.19",
+  "title": "Memora v0.7.19",
+  "apkUrl": "https://muse.ai/files/1571810992673399/1526268036022925/hugwfbibqqcjphs7ljbo09sp/memora-v0.7.19-release.apk",
   "apkSize": 22251654,
-  "releaseNotes": "# Memora v0.7.18\n\nCrash-loop fix + safe mode. Memora could open, show home briefly,\nthen close itself \u2014 every time.\n\n- If Android refuses the backup foreground service when an\n  interrupted backup resumes (background time limit), Memora now\n  stops that service cleanly instead of Android killing the whole\n  app seconds after home appears. Queue and part state are kept;\n  the backup resumes on the next healthy open.\n- Telegram startup errors and other launch-time failures are now\n  contained instead of closing the app, and a Telegram session\n  that closes immediately no longer re-initialises in a loop.\n- New safe mode: if a launch ever dies within seconds, the next\n  open shows your cached photos with a banner \u2014 backup, sync and\n  update checks paused \u2014 with **Share diagnostics** and\n  **Resume normal** buttons. The app always opens, and the crash\n  log can always be shared. Safe mode deletes nothing.\n- Crash diagnostics are now written durably (they could be lost\n  when the crashing process died), so More > Diagnostics reliably\n  has the reason.\n\nInstalls over v0.7.17, keeping login, vault and data. Do not\nuninstall or clear data \u2014 that would lose login and vault. Each\nperson uses their own Telegram account, api_id/api_hash and\nencryption password. If you forget your encryption password,\nencrypted backups cannot be recovered.\n\nSHA-256: `424615337280471aa91d7e1d3ac65ee48a1eb8ade624d039bef8ea80e509585e`\n",
-  "apkAsset": "memora-v0.7.18-release.apk",
+  "releaseNotes": "# Memora v0.7.19\n\nSelection Restore + Back up, and an opaque selection bar.\n\n- Long-press to select, then tap **Restore** to bring the selected\n  cloud items back to this device (progress sheet with Cancel;\n  items already on the phone are skipped and counted).\n- Tap **Back up** to upload exactly the selected items now,\n  encrypted, in the background. Already-backed items are skipped\n  with a count; cloud-deleted items re-back up; Wi-Fi-only is\n  respected, so the run waits for Wi-Fi instead of using mobile\n  data.\n- The selection bar is now solid and darker \u2014 the profile name\n  and Encrypted chip behind it no longer show through or overlap\n  the text.\n- Works on Photos, Albums, search, Documents, Restore sections\n  and Memories, wherever multi-select works.\n\nInstalls over v0.7.18 keeping login, vault and data.\n",
+  "apkAsset": "memora-v0.7.19-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "Crash-loop fix + safe mode: Memora could open, show home briefly, then close every time when an interrupted backup resumed and Android refused the foreground service, or Telegram startup hit an error. Those paths now fail safely instead of closing the app. If a launch ever dies young, the next open is safe mode: cached photos with a banner, backup/sync/update checks paused, with Share diagnostics and Resume normal buttons. Nothing is deleted; login, vault, queue and part state are preserved. Installs over v0.7.17 keeping login, vault and data \u2014 do not uninstall or clear data.",
-  "sha256": "424615337280471aa91d7e1d3ac65ee48a1eb8ade624d039bef8ea80e509585e",
-  "versionCode": 32,
-  "versionName": "0.7.18"
+  "notes": "Selection Restore + Back up: long-press to select, then Restore brings selected cloud items back to this device (progress + Cancel, already-on-phone items skipped and counted) and Back up uploads exactly the selected items encrypted in the background (already-backed skipped with a count, cloud-deleted re-backed, Wi-Fi-only respected). The selection bar is now solid/opaque so the profile name and Encrypted chip no longer show through or overlap. Installs over v0.7.18 keeping login, vault and data.",
+  "sha256": "7c449f135afb23166764305fe677f94f46577892119d76ac6ff8ae7972934ca3",
+  "versionCode": 33,
+  "versionName": "0.7.19"
 }
