@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.17",
-  "title": "Memora v0.7.17",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1221125290243451/yw8f4vxzamolifjdb8lzh48y/memora-v0.7.17-release.apk",
-  "apkSize": 22251658,
-  "releaseNotes": "# Memora v0.7.17\n\nBackup no longer gets stuck on \"Encrypting \u2026\".\n\n- Encrypting and uploading now show live percent, sizes and speed,\n  so a large video visibly moves through both phases.\n- If a file's source stops responding while reading, or an upload\n  receives no data for 3 minutes, that one file is marked failed\n  with the reason and the rest of the queue continues \u2014 one bad\n  file can no longer block thousands of pending files. Tap\n  Retry failed to try it again.\n- Leftover part temps from a killed run are cleaned at backup\n  start. Queue and part state are preserved across the update:\n  a stuck file resumes from its part state, already-uploaded\n  parts are skipped, pending stays pending.\n- Encryption format is unchanged; existing backups restore\n  exactly as before. Photo and video playback are untouched.\n\nInstalls over v0.7.16, keeping login, vault and data. Each person\nuses their own Telegram account, api_id/api_hash and encryption\npassword. If you forget your encryption password, encrypted\nbackups cannot be recovered.\n\nSHA-256: `1b01a7c4996847d903697cdbe1d0ab255cedc62d4438adf8d31b5a0e77d29c9e`\n",
-  "versionCode": 31,
-  "versionName": "0.7.17",
-  "apkAsset": "memora-v0.7.17-release.apk",
-  "sha256": "1b01a7c4996847d903697cdbe1d0ab255cedc62d4438adf8d31b5a0e77d29c9e",
-  "notes": "Stuck-encrypting backup fixed: encrypting and uploading now show live percent, sizes and speed; a file whose source or upload stalls is marked failed with the reason and the queue continues instead of hanging forever; stale part temps from a killed run are cleaned. Queue and part state are preserved, so a stuck file resumes and pending files stay pending. Encryption format unchanged. Installs over v0.7.16 keeping login, vault and data.",
+  "tag": "v0.7.18",
+  "title": "Memora v0.7.18",
+  "apkUrl": "https://muse.ai/files/1571810992673399/3122871291389581/hc8zacfj840zjva2uhrx3gsx/memora-v0.7.18-release.apk",
+  "apkSize": 22251654,
+  "releaseNotes": "# Memora v0.7.18\n\nCrash-loop fix + safe mode. Memora could open, show home briefly,\nthen close itself \u2014 every time.\n\n- If Android refuses the backup foreground service when an\n  interrupted backup resumes (background time limit), Memora now\n  stops that service cleanly instead of Android killing the whole\n  app seconds after home appears. Queue and part state are kept;\n  the backup resumes on the next healthy open.\n- Telegram startup errors and other launch-time failures are now\n  contained instead of closing the app, and a Telegram session\n  that closes immediately no longer re-initialises in a loop.\n- New safe mode: if a launch ever dies within seconds, the next\n  open shows your cached photos with a banner \u2014 backup, sync and\n  update checks paused \u2014 with **Share diagnostics** and\n  **Resume normal** buttons. The app always opens, and the crash\n  log can always be shared. Safe mode deletes nothing.\n- Crash diagnostics are now written durably (they could be lost\n  when the crashing process died), so More > Diagnostics reliably\n  has the reason.\n\nInstalls over v0.7.17, keeping login, vault and data. Do not\nuninstall or clear data \u2014 that would lose login and vault. Each\nperson uses their own Telegram account, api_id/api_hash and\nencryption password. If you forget your encryption password,\nencrypted backups cannot be recovered.\n\nSHA-256: `424615337280471aa91d7e1d3ac65ee48a1eb8ade624d039bef8ea80e509585e`\n",
+  "apkAsset": "memora-v0.7.18-release.apk",
   "mandatory": false,
-  "minVersionCode": 0
+  "minVersionCode": 0,
+  "notes": "Crash-loop fix + safe mode: Memora could open, show home briefly, then close every time when an interrupted backup resumed and Android refused the foreground service, or Telegram startup hit an error. Those paths now fail safely instead of closing the app. If a launch ever dies young, the next open is safe mode: cached photos with a banner, backup/sync/update checks paused, with Share diagnostics and Resume normal buttons. Nothing is deleted; login, vault, queue and part state are preserved. Installs over v0.7.17 keeping login, vault and data \u2014 do not uninstall or clear data.",
+  "sha256": "424615337280471aa91d7e1d3ac65ee48a1eb8ade624d039bef8ea80e509585e",
+  "versionCode": 32,
+  "versionName": "0.7.18"
 }
