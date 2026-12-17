@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.19",
-  "title": "Memora v0.7.19",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1526268036022925/hugwfbibqqcjphs7ljbo09sp/memora-v0.7.19-release.apk",
-  "apkSize": 22251654,
-  "releaseNotes": "# Memora v0.7.19\n\nSelection Restore + Back up, and an opaque selection bar.\n\n- Long-press to select, then tap **Restore** to bring the selected\n  cloud items back to this device (progress sheet with Cancel;\n  items already on the phone are skipped and counted).\n- Tap **Back up** to upload exactly the selected items now,\n  encrypted, in the background. Already-backed items are skipped\n  with a count; cloud-deleted items re-back up; Wi-Fi-only is\n  respected, so the run waits for Wi-Fi instead of using mobile\n  data.\n- The selection bar is now solid and darker \u2014 the profile name\n  and Encrypted chip behind it no longer show through or overlap\n  the text.\n- Works on Photos, Albums, search, Documents, Restore sections\n  and Memories, wherever multi-select works.\n\nInstalls over v0.7.18 keeping login, vault and data.\n",
-  "apkAsset": "memora-v0.7.19-release.apk",
+  "tag": "v0.7.20",
+  "title": "Memora v0.7.20",
+  "apkUrl": "https://muse.ai/files/1571810992673399/3012264379123473/stpb9obtij51aziiq34jh1v1/memora-v0.7.20-release.apk",
+  "apkSize": 22251662,
+  "releaseNotes": "# Memora v0.7.20\n\nFixed a crash found from real diagnostics: background backup could close the app on newer Android (foreground service type missing on WorkManager's service). Safe mode worked as designed. Now the type is declared correctly, foreground failures are recorded and shown in the Backup tab with a keep-app-open fallback, and the queue is preserved. If you are in safe mode: update in place, tap Resume normal, do not uninstall or clear data. Installs over v0.7.19 keeping login, vault, queue and data.\n",
+  "apkAsset": "memora-v0.7.20-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "Selection Restore + Back up: long-press to select, then Restore brings selected cloud items back to this device (progress + Cancel, already-on-phone items skipped and counted) and Back up uploads exactly the selected items encrypted in the background (already-backed skipped with a count, cloud-deleted re-backed, Wi-Fi-only respected). The selection bar is now solid/opaque so the profile name and Encrypted chip no longer show through or overlap. Installs over v0.7.18 keeping login, vault and data.",
-  "sha256": "7c449f135afb23166764305fe677f94f46577892119d76ac6ff8ae7972934ca3",
-  "versionCode": 33,
-  "versionName": "0.7.19"
+  "notes": "Fixed a crash found from real diagnostics: background backup could close the app on newer Android (foreground service type missing on WorkManager's service). Safe mode worked as designed. Now the type is declared correctly, foreground failures are recorded and shown in the Backup tab with a keep-app-open fallback, and the queue is preserved. If you are in safe mode: update in place, tap Resume normal, do not uninstall or clear data. Installs over v0.7.19 keeping login, vault, queue and data.",
+  "sha256": "10a9dfca227f9568ba7a1ca8f3894acc8d70412d4478592fec39a0e0317571ac",
+  "versionCode": 34,
+  "versionName": "0.7.20"
 }
