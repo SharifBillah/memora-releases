@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.22",
-  "title": "Memora v0.7.22",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1733727468341678/auffc5u2rhqymj0g2tz871te/memora-v0.7.22-release.apk",
+  "tag": "v0.7.23",
+  "title": "Memora v0.7.23",
+  "apkUrl": "https://muse.ai/files/1571810992673399/1863096818230784/5mhrlc89ucc2cy0yp18reyrv/memora-v0.7.23-release.apk",
   "apkSize": 22268070,
-  "releaseNotes": "# Memora v0.7.22 \u2014 safe-mode false positives fixed\n\nMemora could turn safe mode on after a normal quick visit \u2014 open,\nglance, swipe away \u2014 even with no crash recorded. That is fixed.\n\n- Safe mode now needs real evidence: a recorded crash during the\n  previous launch, or three launches in a row closing before the\n  home screen settled. A single short visit never triggers it.\n- Quick visits and clean exits (home, back, swipe from recents)\n  count as normal use.\n- If safe mode was already on from the old false alarm and there\n  is no crash log, it clears itself on this update.\n- Resume normal clears the counters; only a new crash brings\n  safe mode back.\n- Diagnostics no longer shows scary fake \"recovered error\"\n  entries for safe mode; a genuine safe-mode entry is one plain\n  note. True crash-loop protection is unchanged.\n\nInstalls over v0.7.21, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
-  "apkAsset": "memora-v0.7.22-release.apk",
+  "releaseNotes": "# Memora v0.7.23 \u2014 Backup screen polish\n\nThree fixes from Sharif's marked screenshot. UI only \u2014 no backup\nengine changes, so no new crash risk in the queue itself.\n\n- Stat chips (Encrypted / Pending / Failed / Known): icon, number\n  and label are now all centre-aligned, equal chip size. The\n  number and label previously sat left while the icon centred.\n- No more always-on progress bar and \"Ready\" text. While idle the\n  Backup screen is clean; when a backup runs (or is paused,\n  waiting for network, or failed) a rounded accent-gradient\n  progress card expands smoothly with the stage, percent, files\n  done/total and speed, then collapses when finished.\n- Bottom navigation is now a fully opaque solid bar. Photos and\n  text no longer show through behind it on any tab.\n\nInstalls over v0.7.22, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
+  "apkAsset": "memora-v0.7.23-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "Safe-mode false positives fixed. Memora could turn safe mode on after a normal quick visit (open, glance, swipe away) even with no crash recorded. Safe mode now needs real evidence: a recorded crash during the previous launch, or three launches in a row closing before the home screen settled. Quick visits and clean exits count as normal, existing false safe mode clears on update, and diagnostics no longer shows scary fake error entries for safe mode. Installs over v0.7.21 keeping login, vault, queue and data. Do not uninstall or clear data.",
-  "sha256": "2152c8124b7d56d0b82c8750d9df6995bebe4310dbd660c27487d530e2984e17",
-  "versionCode": 36,
-  "versionName": "0.7.22"
+  "notes": "Backup screen polish. The Encrypted/Pending/Failed/Known stat chips are now perfectly centre-aligned. The progress bar and Ready text no longer sit on screen while idle \u2014 a rounded gradient progress card with stage, percent and speed appears smoothly only while a backup is running, paused, waiting for network, or failed. The bottom navigation bar is now fully opaque, so photos and text no longer show through behind it. Installs over v0.7.22 keeping login, vault, queue and data. Do not uninstall or clear data.",
+  "sha256": "06ccb49041004e68f8631a0b39871ff65e77a790828f4f215bff2b5931601048",
+  "versionCode": 37,
+  "versionName": "0.7.23"
 }
