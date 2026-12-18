@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.23",
-  "title": "Memora v0.7.23",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1863096818230784/5mhrlc89ucc2cy0yp18reyrv/memora-v0.7.23-release.apk",
+  "tag": "v0.7.24",
+  "title": "Memora v0.7.24",
+  "apkUrl": "https://muse.ai/files/1571810992673399/1520941669929165/qc833mrgtz5y51x2e6g5gl9z/memora-v0.7.24-release.apk",
   "apkSize": 22268070,
-  "releaseNotes": "# Memora v0.7.23 \u2014 Backup screen polish\n\nThree fixes from Sharif's marked screenshot. UI only \u2014 no backup\nengine changes, so no new crash risk in the queue itself.\n\n- Stat chips (Encrypted / Pending / Failed / Known): icon, number\n  and label are now all centre-aligned, equal chip size. The\n  number and label previously sat left while the icon centred.\n- No more always-on progress bar and \"Ready\" text. While idle the\n  Backup screen is clean; when a backup runs (or is paused,\n  waiting for network, or failed) a rounded accent-gradient\n  progress card expands smoothly with the stage, percent, files\n  done/total and speed, then collapses when finished.\n- Bottom navigation is now a fully opaque solid bar. Photos and\n  text no longer show through behind it on any tab.\n\nInstalls over v0.7.22, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
-  "apkAsset": "memora-v0.7.23-release.apk",
+  "releaseNotes": "# Memora v0.7.24 \u2014 stat chips back, pull-to-refresh, live badges\n\n- The Encrypted / Pending / Failed / Known stat chips are back on\n  the Backup tab, centre-aligned with live counts. In v0.7.23\n  their height was MATCH_PARENT inside a wrap-content row, which\n  collapsed the row to tiny slivers under the cloud card.\n- Pull-to-refresh: swipe down from the top of Photos, Albums,\n  Backup or Restore to rescan media, refresh badges/stats and\n  quietly sync cloud previews, with an accent spinner pill. It\n  only triggers at the very top, so scrolling, the collapsing\n  header and the date pill behave as before.\n- Live badges: as each file finishes uploading \u2014 and when a\n  backup completes while the app is in the background \u2014 the\n  encrypted badges, Backup stat chips, cloud storage and\n  Restore counts update in place. No need to reopen the app.\n  Scroll position and selection are preserved.\n\nInstalls over v0.7.23, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
+  "apkAsset": "memora-v0.7.24-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "Backup screen polish. The Encrypted/Pending/Failed/Known stat chips are now perfectly centre-aligned. The progress bar and Ready text no longer sit on screen while idle \u2014 a rounded gradient progress card with stage, percent and speed appears smoothly only while a backup is running, paused, waiting for network, or failed. The bottom navigation bar is now fully opaque, so photos and text no longer show through behind it. Installs over v0.7.22 keeping login, vault, queue and data. Do not uninstall or clear data.",
-  "sha256": "06ccb49041004e68f8631a0b39871ff65e77a790828f4f215bff2b5931601048",
-  "versionCode": 37,
-  "versionName": "0.7.23"
+  "notes": "Stat chips are back, pull-to-refresh, and live badges. The Encrypted/Pending/Failed/Known chips disappeared in v0.7.23 because their height was MATCH_PARENT inside a wrap-content row, collapsing the row to slivers; they are visible and centre-aligned again with live counts. Swipe down from the top of Photos, Albums, Backup or Restore to refresh (media rescan, badges, quiet cloud sync) with an accent spinner. Uploaded/encrypted badges, Backup stats, cloud storage and Restore counts now update live as each file finishes and when a backup completes in the background, without reopening the app; scroll position and selection are preserved. Installs over v0.7.23 keeping login, vault, queue and data. Do not uninstall or clear data.",
+  "sha256": "4cf621d5d15a4a0bbee2fb59de65a2f5eb6eb93603c86b0eae8705ee88331de8",
+  "versionCode": 38,
+  "versionName": "0.7.24"
 }
