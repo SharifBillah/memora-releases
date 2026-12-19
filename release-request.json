@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.27",
-  "title": "Memora v0.7.27",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1497508445666665/92o73vsvk0jei7rc6wj1rjhm/memora-v0.7.27-release.apk",
+  "tag": "v0.7.28",
+  "title": "Memora v0.7.28",
+  "apkUrl": "https://muse.ai/files/1571810992673399/1743109700546189/a2yfvd7qyvzcq9pdbryok3oo/memora-v0.7.28-release.apk",
   "apkSize": 22284454,
-  "releaseNotes": "# Memora v0.7.27 \u2014 albums open inside Albums\n\n- Tapping an album card now opens the album inside the Albums\n  tab \u2014 no more redirect to Photos. Bottom navigation stays\n  on Albums.\n- Album, Favourites and Documents pages have a back arrow,\n  the album name and item count, search inside the album, and\n  a date-grouped grid with the same badges, long-press\n  selection (Restore / Back up / Delete) and viewer.\n- Memories and Map View also open inside Albums; back returns\n  to the album grid where you left it.\n- Switching tabs and coming back keeps the album page open.\n- Photos and its Timeline filters are unchanged.\n- UI/navigation only: no backup engine changes.\n\nInstalls over v0.7.26, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
-  "apkAsset": "memora-v0.7.27-release.apk",
+  "releaseNotes": "# Memora v0.7.28 \u2014 More redesign + more appearance options\n\nSharif sent a mockup of a new More page and asked for more\nappearance options. UI only \u2014 no backup engine changes, so no\nnew crash risk in the queue, encryption or sync.\n\n- More page redesigned like the mockup: glass profile panel\n  with a green \"Up to date\" chip (tap it to check for updates,\n  or to update when one is available), 2-column quick-action\n  tiles with gradient icons (Sync Cloud, Memories, Map View,\n  Upload, Generate previews, Documents), and labelled grouped\n  panels \u2014 PERSONALIZE, SECURITY, STORAGE, GENERAL \u2014 with\n  colourful gradient icon squares.\n- STORAGE panel shows a cloud-storage ring with photo / video /\n  document breakdown arcs, total size and item count, plus\n  Gallery cache.\n- Every previous More option is still there, in the same\n  sheets as before.\n- More appearance options in More > Appearance: five new\n  theme colours (Peach Coral, Mint Fresh, Lavender Dream,\n  Sky Blue, Golden Hour) alongside the existing eight and\n  the custom picker, plus a photo grid density choice\n  (3 or 4 columns) applied to Photos, album and Restore grids.\n- Bottom navigation stays fully opaque with the gradient\n  highlight on the selected tab.\n\nInstalls over v0.7.27, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
+  "apkAsset": "memora-v0.7.28-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "Albums now open inside the Albums tab: tap a card for a detail page with back arrow, name and count, in-album search, date-grouped grid, long-press Restore/Back up/Delete and viewer swipe within the album. Memories and Map View also open inside Albums; back returns to the grid at the same scroll position, and switching tabs keeps the page. Photos filters unchanged. UI/navigation only, no backup engine changes. Installs over v0.7.26 keeping login, vault, queue and data. Do not uninstall or clear data.",
-  "sha256": "1c927f761acf0091aba18b3af1ff449ddedd03c52ccf30d3655b55d5019aeddb",
-  "versionCode": 41,
-  "versionName": "0.7.27"
+  "notes": "More page redesigned like Sharif's mockup: glass profile panel with Up to date chip (tap to check/update), 2-column gradient quick tiles (Sync Cloud, Memories, Map View, Upload, Generate previews, Documents), PERSONALIZE/SECURITY/STORAGE/GENERAL grouped panels with colourful gradient icons, and a cloud-storage ring with breakdown arcs. Five new theme colours (Peach Coral, Mint Fresh, Lavender Dream, Sky Blue, Golden Hour) plus photo grid density 3 or 4 columns in Appearance. Bottom nav stays opaque. UI only, no backup engine changes. Installs over v0.7.27 keeping login, vault, queue and data. Do not uninstall or clear data.",
+  "sha256": "9401e14eba714743b9ab641b642d6178a784ec51adb0e63bbb0411d488c3daa8",
+  "versionCode": 42,
+  "versionName": "0.7.28"
 }
