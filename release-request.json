@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.24",
-  "title": "Memora v0.7.24",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1520941669929165/qc833mrgtz5y51x2e6g5gl9z/memora-v0.7.24-release.apk",
+  "tag": "v0.7.25",
+  "title": "Memora v0.7.25",
+  "apkUrl": "https://muse.ai/files/1571810992673399/1172036015622114/hu52edlkoaflatkvoryqjils/memora-v0.7.25-release.apk",
   "apkSize": 22268070,
-  "releaseNotes": "# Memora v0.7.24 \u2014 stat chips back, pull-to-refresh, live badges\n\n- The Encrypted / Pending / Failed / Known stat chips are back on\n  the Backup tab, centre-aligned with live counts. In v0.7.23\n  their height was MATCH_PARENT inside a wrap-content row, which\n  collapsed the row to tiny slivers under the cloud card.\n- Pull-to-refresh: swipe down from the top of Photos, Albums,\n  Backup or Restore to rescan media, refresh badges/stats and\n  quietly sync cloud previews, with an accent spinner pill. It\n  only triggers at the very top, so scrolling, the collapsing\n  header and the date pill behave as before.\n- Live badges: as each file finishes uploading \u2014 and when a\n  backup completes while the app is in the background \u2014 the\n  encrypted badges, Backup stat chips, cloud storage and\n  Restore counts update in place. No need to reopen the app.\n  Scroll position and selection are preserved.\n\nInstalls over v0.7.23, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
-  "apkAsset": "memora-v0.7.24-release.apk",
+  "releaseNotes": "# Memora v0.7.25 \u2014 backup-complete notification toggle\n\n- After auto backup, the \"Backup complete\" notification is no\n  longer shown by default \u2014 a successful backup finishes quietly.\n- New switch: Backup tab \u2192 Backup settings \u2192 \"Backup complete\n  notification\". Turn it on if you want the finished notification.\n- The progress notification while backing up stays (Android\n  requires it for background backup), and failures still notify\n  (failed files, login needed, locked vault) so you can retry.\n- In-app summary unchanged. Turning it off is safe \u2014 backup\n  itself, the queue and auto backup are not affected.\n\nInstalls over v0.7.24, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
+  "apkAsset": "memora-v0.7.25-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "Stat chips are back, pull-to-refresh, and live badges. The Encrypted/Pending/Failed/Known chips disappeared in v0.7.23 because their height was MATCH_PARENT inside a wrap-content row, collapsing the row to slivers; they are visible and centre-aligned again with live counts. Swipe down from the top of Photos, Albums, Backup or Restore to refresh (media rescan, badges, quiet cloud sync) with an accent spinner. Uploaded/encrypted badges, Backup stats, cloud storage and Restore counts now update live as each file finishes and when a backup completes in the background, without reopening the app; scroll position and selection are preserved. Installs over v0.7.23 keeping login, vault, queue and data. Do not uninstall or clear data.",
-  "sha256": "4cf621d5d15a4a0bbee2fb59de65a2f5eb6eb93603c86b0eae8705ee88331de8",
-  "versionCode": 38,
-  "versionName": "0.7.24"
+  "notes": "Backup-complete notification is now off by default: a successful auto/manual backup finishes quietly, with a new switch in Backup settings to turn it back on. The progress notification while backing up stays (Android requires it for background backup), and failure/action-needed alerts (failed files, login needed, locked vault) still notify. In-app summary unchanged; no engine or queue changes. Installs over v0.7.24 keeping login, vault, queue and data. Do not uninstall or clear data.",
+  "sha256": "5c1f9f94ef2055f20da96f9fe29cadc5f30aee8fd7fc13ec120e451078d09a67",
+  "versionCode": 39,
+  "versionName": "0.7.25"
 }
