@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.26",
-  "title": "Memora v0.7.26",
-  "apkUrl": "https://muse.ai/files/1571810992673399/29992587857011973/y72eubfds89eahd30a7eca4i/memora-v0.7.26-release.apk",
-  "apkSize": 22268070,
-  "releaseNotes": "# Memora v0.7.26 \u2014 Albums like Google Photos\n\n- Albums is now a two-column card grid, like Google Photos\n  Collections: a large cover photo for each album, the album\n  name and item count centred below it.\n- A small badge on the cover shows backup status: cloud with a\n  green check when everything is backed up, amber cloud-upload\n  while some items are still pending.\n- Memories, Map View, Favourites and Documents are cards in the\n  same grid, with real covers where possible.\n- Tap a card to open the album as before \u2014 date-grouped photos,\n  long-press selection and the viewer are unchanged.\n- UI only: no backup engine changes.\n\nInstalls over v0.7.25, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
-  "apkAsset": "memora-v0.7.26-release.apk",
+  "tag": "v0.7.27",
+  "title": "Memora v0.7.27",
+  "apkUrl": "https://muse.ai/files/1571810992673399/1497508445666665/92o73vsvk0jei7rc6wj1rjhm/memora-v0.7.27-release.apk",
+  "apkSize": 22284454,
+  "releaseNotes": "# Memora v0.7.27 \u2014 albums open inside Albums\n\n- Tapping an album card now opens the album inside the Albums\n  tab \u2014 no more redirect to Photos. Bottom navigation stays\n  on Albums.\n- Album, Favourites and Documents pages have a back arrow,\n  the album name and item count, search inside the album, and\n  a date-grouped grid with the same badges, long-press\n  selection (Restore / Back up / Delete) and viewer.\n- Memories and Map View also open inside Albums; back returns\n  to the album grid where you left it.\n- Switching tabs and coming back keeps the album page open.\n- Photos and its Timeline filters are unchanged.\n- UI/navigation only: no backup engine changes.\n\nInstalls over v0.7.26, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
+  "apkAsset": "memora-v0.7.27-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "Albums redesigned like Google Photos Collections: two-column cards with large covers, centred album name and item count, and a backup-status badge on the cover (cloud + green check when all backed up, amber cloud-upload while pending). Memories, Map View, Favourites and Documents are cards in the same grid. Tapping a card opens the same album page as before. UI only, no backup engine changes. Installs over v0.7.25 keeping login, vault, queue and data. Do not uninstall or clear data.",
-  "sha256": "988c6dbe2167663d090fa2bc5336a74e62b34602a31058ad63931c0464e784ac",
-  "versionCode": 40,
-  "versionName": "0.7.26"
+  "notes": "Albums now open inside the Albums tab: tap a card for a detail page with back arrow, name and count, in-album search, date-grouped grid, long-press Restore/Back up/Delete and viewer swipe within the album. Memories and Map View also open inside Albums; back returns to the grid at the same scroll position, and switching tabs keeps the page. Photos filters unchanged. UI/navigation only, no backup engine changes. Installs over v0.7.26 keeping login, vault, queue and data. Do not uninstall or clear data.",
+  "sha256": "1c927f761acf0091aba18b3af1ff449ddedd03c52ccf30d3655b55d5019aeddb",
+  "versionCode": 41,
+  "versionName": "0.7.27"
 }
