@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.25",
-  "title": "Memora v0.7.25",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1172036015622114/hu52edlkoaflatkvoryqjils/memora-v0.7.25-release.apk",
+  "tag": "v0.7.26",
+  "title": "Memora v0.7.26",
+  "apkUrl": "https://muse.ai/files/1571810992673399/29992587857011973/y72eubfds89eahd30a7eca4i/memora-v0.7.26-release.apk",
   "apkSize": 22268070,
-  "releaseNotes": "# Memora v0.7.25 \u2014 backup-complete notification toggle\n\n- After auto backup, the \"Backup complete\" notification is no\n  longer shown by default \u2014 a successful backup finishes quietly.\n- New switch: Backup tab \u2192 Backup settings \u2192 \"Backup complete\n  notification\". Turn it on if you want the finished notification.\n- The progress notification while backing up stays (Android\n  requires it for background backup), and failures still notify\n  (failed files, login needed, locked vault) so you can retry.\n- In-app summary unchanged. Turning it off is safe \u2014 backup\n  itself, the queue and auto backup are not affected.\n\nInstalls over v0.7.24, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
-  "apkAsset": "memora-v0.7.25-release.apk",
+  "releaseNotes": "# Memora v0.7.26 \u2014 Albums like Google Photos\n\n- Albums is now a two-column card grid, like Google Photos\n  Collections: a large cover photo for each album, the album\n  name and item count centred below it.\n- A small badge on the cover shows backup status: cloud with a\n  green check when everything is backed up, amber cloud-upload\n  while some items are still pending.\n- Memories, Map View, Favourites and Documents are cards in the\n  same grid, with real covers where possible.\n- Tap a card to open the album as before \u2014 date-grouped photos,\n  long-press selection and the viewer are unchanged.\n- UI only: no backup engine changes.\n\nInstalls over v0.7.25, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
+  "apkAsset": "memora-v0.7.26-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "Backup-complete notification is now off by default: a successful auto/manual backup finishes quietly, with a new switch in Backup settings to turn it back on. The progress notification while backing up stays (Android requires it for background backup), and failure/action-needed alerts (failed files, login needed, locked vault) still notify. In-app summary unchanged; no engine or queue changes. Installs over v0.7.24 keeping login, vault, queue and data. Do not uninstall or clear data.",
-  "sha256": "5c1f9f94ef2055f20da96f9fe29cadc5f30aee8fd7fc13ec120e451078d09a67",
-  "versionCode": 39,
-  "versionName": "0.7.25"
+  "notes": "Albums redesigned like Google Photos Collections: two-column cards with large covers, centred album name and item count, and a backup-status badge on the cover (cloud + green check when all backed up, amber cloud-upload while pending). Memories, Map View, Favourites and Documents are cards in the same grid. Tapping a card opens the same album page as before. UI only, no backup engine changes. Installs over v0.7.25 keeping login, vault, queue and data. Do not uninstall or clear data.",
+  "sha256": "988c6dbe2167663d090fa2bc5336a74e62b34602a31058ad63931c0464e784ac",
+  "versionCode": 40,
+  "versionName": "0.7.26"
 }
