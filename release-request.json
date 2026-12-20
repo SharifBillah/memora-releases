@@ -1,14 +1,14 @@
 {
-  "tag": "v0.7.28",
-  "title": "Memora v0.7.28",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1743109700546189/a2yfvd7qyvzcq9pdbryok3oo/memora-v0.7.28-release.apk",
-  "apkSize": 22284454,
-  "releaseNotes": "# Memora v0.7.28 \u2014 More redesign + more appearance options\n\nSharif sent a mockup of a new More page and asked for more\nappearance options. UI only \u2014 no backup engine changes, so no\nnew crash risk in the queue, encryption or sync.\n\n- More page redesigned like the mockup: glass profile panel\n  with a green \"Up to date\" chip (tap it to check for updates,\n  or to update when one is available), 2-column quick-action\n  tiles with gradient icons (Sync Cloud, Memories, Map View,\n  Upload, Generate previews, Documents), and labelled grouped\n  panels \u2014 PERSONALIZE, SECURITY, STORAGE, GENERAL \u2014 with\n  colourful gradient icon squares.\n- STORAGE panel shows a cloud-storage ring with photo / video /\n  document breakdown arcs, total size and item count, plus\n  Gallery cache.\n- Every previous More option is still there, in the same\n  sheets as before.\n- More appearance options in More > Appearance: five new\n  theme colours (Peach Coral, Mint Fresh, Lavender Dream,\n  Sky Blue, Golden Hour) alongside the existing eight and\n  the custom picker, plus a photo grid density choice\n  (3 or 4 columns) applied to Photos, album and Restore grids.\n- Bottom navigation stays fully opaque with the gradient\n  highlight on the selected tab.\n\nInstalls over v0.7.27, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
-  "apkAsset": "memora-v0.7.28-release.apk",
+  "tag": "v0.7.29",
+  "title": "Memora v0.7.29",
+  "apkUrl": "https://muse.ai/files/1571810992673399/1709124517229909/g8vx6701v5u232wr5lstcj8g/memora-v0.7.29-release.apk",
+  "apkSize": 22285002,
+  "releaseNotes": "# Memora v0.7.29 \u2014 Sharif's four UI changes\n\nSharif listed four problems first, then approved the build.\nUI only \u2014 no backup engine changes.\n\n- More page quick tiles trimmed to just Sync Cloud and Upload\n  in one row. Memories, Map View, Generate previews and\n  Documents tiles removed from More (they live elsewhere:\n  sparkle menu, Restore and Albums).\n- Restore page: \"Sync cloud previews\" and \"Generate previews\"\n  buttons are now exactly the same size.\n- Albums page: Memories and Map View cards removed.\n  Favourites, Documents and album cards remain; Memories and\n  Map View are still reachable from the Photos sparkle menu.\n- All icons colourful gradient: a per-icon gradient palette\n  now covers More, Backup rows and stat chips, Restore\n  section icons, Albums fallback covers, status/empty-state\n  chips, bottom-sheet title and option icons, and viewer\n  action buttons \u2014 white glyphs, readable in dark and light.\n\nInstalls over v0.7.28, keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
+  "apkAsset": "memora-v0.7.29-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "More page redesigned like Sharif's mockup: glass profile panel with Up to date chip (tap to check/update), 2-column gradient quick tiles (Sync Cloud, Memories, Map View, Upload, Generate previews, Documents), PERSONALIZE/SECURITY/STORAGE/GENERAL grouped panels with colourful gradient icons, and a cloud-storage ring with breakdown arcs. Five new theme colours (Peach Coral, Mint Fresh, Lavender Dream, Sky Blue, Golden Hour) plus photo grid density 3 or 4 columns in Appearance. Bottom nav stays opaque. UI only, no backup engine changes. Installs over v0.7.27 keeping login, vault, queue and data. Do not uninstall or clear data.",
-  "sha256": "9401e14eba714743b9ab641b642d6178a784ec51adb0e63bbb0411d488c3daa8",
-  "versionCode": 42,
-  "versionName": "0.7.28"
+  "notes": "More quick tiles trimmed to Sync Cloud + Upload only. Restore Sync/Generate buttons now the same size. Albums Memories/Map View cards removed (still in Photos sparkle menu). All icons colourful gradient across More, Backup, Restore, Albums, sheets and viewer. UI only, no backup engine changes. Installs over v0.7.28 keeping login, vault, queue and data. Do not uninstall or clear data.",
+  "sha256": "72fa03a0d7e48fe4534473a7a4ca9259de4d03c21ff55785788a10d0294e1236",
+  "versionCode": 43,
+  "versionName": "0.7.29"
 }
