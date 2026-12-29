@@ -1,14 +1,14 @@
 {
-  "tag": "v0.8.2",
-  "title": "Memora v0.8.2",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1037445298860530/ey1vhw6cymf9tc5ohz1jjvqo/memora-v0.8.2-release.apk",
-  "apkSize": 49146993,
-  "releaseNotes": "# Memora v0.8.2 \u2014 Ask search: describe the picture\n\nSharif (2026-12-30): remove the category chips under search,\nkeep the smart search engine, and make it description search \u2014\n\"duijon chilo picture e, ekjon bose arekjon dariye\" should find\nthat picture.\nInstalls over v0.8.1 keeping login, vault, queue and data.\nDo not uninstall or clear data.\n\n- **No category chips**: the Documents/People/Nature chip row\n  under the search bar is gone; home is cleaner, Timeline pill\n  sits right under search.\n- **Ask / description search** (English + Banglish): people\n  count (ekjon/duijon/tinjon, one/two people, group), pose\n  (bose/bosha/sitting, dariye/darano/standing), objects\n  (watch/ghori, food/khabar, bike, car/gari, document/kagoj),\n  places/scenes, colours (lal, nil, sobuj, red, blue...),\n  selfie. Conditions combine; best matches first under a\n  \"Best matches \u00b7 2 people \u00b7 1 sitting \u00b7 1 standing\" header.\n  Exact counts beat unknown-pose partials; contradicted\n  photos (e.g. both standing, or 3 people) are excluded.\n- **Pose indexing on-device**: ML Kit pose detection has no\n  Play-services artifact (checked), so the bundled model ships\n  in the APK \u2014 that is why this APK is much bigger. Pose runs\n  per person on a body crop under each detected face;\n  sitting/standing comes from hip/knee/ankle geometry.\n  Close-ups without visible legs stay unknown, never guessed,\n  and rank below exact matches. Old index rows re-index once\n  in the background (progress in More > Smart Search, pauses\n  during backup, private/trashed excluded, nothing uploaded).\n- **Colours**: dominant frame colours stored locally, so\n  \"lal gari\" finds red-car photos.\n- APK size: 49146993 bytes (v0.8.1 was 22687720; the jump is the\n  bundled pose native library + models).\n",
-  "apkAsset": "memora-v0.8.2-release.apk",
+  "tag": "v0.8.3",
+  "title": "Memora v0.8.3",
+  "apkUrl": "https://muse.ai/files/1571810992673399/1819657625811630/k1e0sbzmu9hymqi5vt6q9na4/memora-v0.8.3-release.apk",
+  "apkSize": 49179987,
+  "releaseNotes": "# Memora v0.8.3 \u2014 Crash fix for v0.8.2 smart indexing\n\nSharif's diagnostics (2026-12-30, v0.8.2): the app crashed into\nsafe mode with NoClassDefFoundError while smart indexing.\n\nRoot cause: ML Kit pose's PoseMiniBenchmarkWorker extends\nandroidx.work.multiprocess.RemoteListenableWorker, but the\nblanket androidx.work exclude (added to dodge a duplicate-class\nfailure) also dropped work-multiprocess, so the class could not\nload on ML Kit's own background thread.\n\n- Ship androidx.work:work-multiprocess:2.9.0 explicitly and keep\n  the benchmark worker classes in R8. Verified in the release\n  dex: RemoteListenableWorker/RemoteWorkerService present, and\n  no non-platform class references are missing.\n- Smart indexing is fully guarded: each ML Kit client inits\n  separately, per-item failures (including Errors) stop or skip\n  gracefully with a diagnostics note and an honest status in\n  More > Smart Search \u2014 indexing can no longer crash the app.\n- Ask search and the removed category chips are unchanged.\n- If you are in safe mode from the v0.8.2 crash: install this\n  update over it (do not uninstall or clear data), open Memora,\n  tap \"Resume normal\", and indexing will run without re-crashing.\n\nInstalls over v0.8.2 keeping login, vault, queue and data.\n",
+  "apkAsset": "memora-v0.8.3-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "Ask search: describe the picture \u2014 'duijon ekjon bose ekjon dariye' / 'two people one sitting one standing', watch, khabar, lal gari. Category chips under search removed. On-device ML Kit labels + face count + bundled pose model (no Play-services pose artifact exists, so APK is bigger), sitting/standing per person, dominant colours, best matches first, private/trashed excluded, nothing uploaded. Old index re-indexes once in background, pauses during backup. Installs over v0.8.1 keeping login, vault, queue and data. Do not uninstall or clear data.",
-  "sha256": "693e27756bbf0db6465ba20c4646adee42e71f61c60e5687347a47cc78a6f564",
-  "versionCode": 46,
-  "versionName": "0.8.2"
+  "notes": "Crash fix: v0.8.2 smart indexing could crash into safe mode (NoClassDefFoundError from ML Kit pose benchmark worker missing androidx.work multiprocess classes). Ships work-multiprocess 2.9.0, keeps benchmark worker in R8, and guards all smart indexing so it degrades instead of crashing. Ask search unchanged. If in safe mode, install over v0.8.2, tap Resume normal. Do not uninstall or clear data.",
+  "sha256": "f312e42ccd440d6ea2126336c9880f8fb63e8647c37c1de415b645206d19fa83",
+  "versionCode": 47,
+  "versionName": "0.8.3"
 }
