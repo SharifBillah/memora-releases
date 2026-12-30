@@ -1,14 +1,14 @@
 {
-  "tag": "v0.8.3",
-  "title": "Memora v0.8.3",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1819657625811630/k1e0sbzmu9hymqi5vt6q9na4/memora-v0.8.3-release.apk",
-  "apkSize": 49179987,
-  "releaseNotes": "# Memora v0.8.3 \u2014 Crash fix for v0.8.2 smart indexing\n\nSharif's diagnostics (2026-12-30, v0.8.2): the app crashed into\nsafe mode with NoClassDefFoundError while smart indexing.\n\nRoot cause: ML Kit pose's PoseMiniBenchmarkWorker extends\nandroidx.work.multiprocess.RemoteListenableWorker, but the\nblanket androidx.work exclude (added to dodge a duplicate-class\nfailure) also dropped work-multiprocess, so the class could not\nload on ML Kit's own background thread.\n\n- Ship androidx.work:work-multiprocess:2.9.0 explicitly and keep\n  the benchmark worker classes in R8. Verified in the release\n  dex: RemoteListenableWorker/RemoteWorkerService present, and\n  no non-platform class references are missing.\n- Smart indexing is fully guarded: each ML Kit client inits\n  separately, per-item failures (including Errors) stop or skip\n  gracefully with a diagnostics note and an honest status in\n  More > Smart Search \u2014 indexing can no longer crash the app.\n- Ask search and the removed category chips are unchanged.\n- If you are in safe mode from the v0.8.2 crash: install this\n  update over it (do not uninstall or clear data), open Memora,\n  tap \"Resume normal\", and indexing will run without re-crashing.\n\nInstalls over v0.8.2 keeping login, vault, queue and data.\n",
-  "apkAsset": "memora-v0.8.3-release.apk",
+  "tag": "v0.8.4",
+  "title": "Memora v0.8.4",
+  "apkUrl": "https://muse.ai/files/1571810992673399/1229875196087657/ygfx1qrmrcovgkudrlapcu77/memora-v0.8.4-release.apk",
+  "apkSize": 67743851,
+  "releaseNotes": "# Memora v0.8.4 \u2014 AI photo search\n\nDescribe any picture in your own words \u2014 Bangla/Banglish or\nEnglish \u2014 and Memora finds it. Search runs fully on this\nphone; photos are never uploaded for search.\n\n- Real built-in AI semantic search (MobileCLIP-S0): each\n  photo gets an on-device embedding during smart indexing,\n  your description is embedded the same way, and best\n  matches rank first under a plain \"Best matches\" header.\n  Banglish descriptions are translated to English for the\n  model; people-count / sitting / standing conditions still\n  boost and filter, and filename matches float to the top.\n- One-time 57 MB model download on your tap (Wi-Fi\n  recommended), offered on first search and in\n  More > Smart Search, with progress, resume, SHA-256\n  verification and a delete option. Until it is downloaded\n  (or if you delete it), label/pose/name search work as\n  before and the app says so honestly.\n- Search box placeholder is now simply \"Ask Memora\u2026\" \u2014\n  example sentences removed from the placeholder, empty\n  state and Smart Search sheet.\n- AI model: MobileCLIP-S0 by Apple, used under the Apple\n  ML Research Model License.\n- Indexing stays incremental, pausable and guarded: a\n  model or indexing failure degrades search, never crashes\n  the app. Private/trashed items stay out of results;\n  people search counts faces only, nobody is identified.\n\nInstalls over v0.8.3 keeping login, vault, queue and data.\nAPK is larger (ONNX Runtime native library); the 57 MB\nmodel itself is not in the APK.\n",
+  "apkAsset": "memora-v0.8.4-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "Crash fix: v0.8.2 smart indexing could crash into safe mode (NoClassDefFoundError from ML Kit pose benchmark worker missing androidx.work multiprocess classes). Ships work-multiprocess 2.9.0, keeps benchmark worker in R8, and guards all smart indexing so it degrades instead of crashing. Ask search unchanged. If in safe mode, install over v0.8.2, tap Resume normal. Do not uninstall or clear data.",
-  "sha256": "f312e42ccd440d6ea2126336c9880f8fb63e8647c37c1de415b645206d19fa83",
-  "versionCode": 47,
-  "versionName": "0.8.3"
+  "notes": "AI photo search: describe any picture in your own words (Bangla/Banglish or English) and Memora finds it, fully on-device. One-time 57 MB model download on your tap (Wi-Fi recommended); photos are never uploaded for search. Search box is now simply Ask Memora. Without the model, label/pose/name search still work. Installs over v0.8.3 keeping login, vault and data. Do not uninstall or clear data.",
+  "sha256": "6cfec2dc68a6f607c989c7240f112572f768b688b0853a008a9e0377f6e7f819",
+  "versionCode": 48,
+  "versionName": "0.8.4"
 }
