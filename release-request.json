@@ -1,14 +1,14 @@
 {
-  "tag": "v0.8.4",
-  "title": "Memora v0.8.4",
-  "apkUrl": "https://muse.ai/files/1571810992673399/1229875196087657/ygfx1qrmrcovgkudrlapcu77/memora-v0.8.4-release.apk",
+  "tag": "v0.8.5",
+  "title": "Memora v0.8.5",
+  "apkUrl": "https://muse.ai/files/1571810992673399/2633978057078965/igsddqu1buinylo1lxc2rlde/memora-v0.8.5-release.apk",
   "apkSize": 67743851,
-  "releaseNotes": "# Memora v0.8.4 \u2014 AI photo search\n\nDescribe any picture in your own words \u2014 Bangla/Banglish or\nEnglish \u2014 and Memora finds it. Search runs fully on this\nphone; photos are never uploaded for search.\n\n- Real built-in AI semantic search (MobileCLIP-S0): each\n  photo gets an on-device embedding during smart indexing,\n  your description is embedded the same way, and best\n  matches rank first under a plain \"Best matches\" header.\n  Banglish descriptions are translated to English for the\n  model; people-count / sitting / standing conditions still\n  boost and filter, and filename matches float to the top.\n- One-time 57 MB model download on your tap (Wi-Fi\n  recommended), offered on first search and in\n  More > Smart Search, with progress, resume, SHA-256\n  verification and a delete option. Until it is downloaded\n  (or if you delete it), label/pose/name search work as\n  before and the app says so honestly.\n- Search box placeholder is now simply \"Ask Memora\u2026\" \u2014\n  example sentences removed from the placeholder, empty\n  state and Smart Search sheet.\n- AI model: MobileCLIP-S0 by Apple, used under the Apple\n  ML Research Model License.\n- Indexing stays incremental, pausable and guarded: a\n  model or indexing failure degrades search, never crashes\n  the app. Private/trashed items stay out of results;\n  people search counts faces only, nobody is identified.\n\nInstalls over v0.8.3 keeping login, vault, queue and data.\nAPK is larger (ONNX Runtime native library); the 57 MB\nmodel itself is not in the APK.\n",
-  "apkAsset": "memora-v0.8.4-release.apk",
+  "releaseNotes": "# Memora v0.8.5 \u2014 AI model download fix\n\nFixes the v0.8.4 AI model download failing on Sharif's\nphone even on Wi-Fi.\n\n- Root cause: Hugging Face answers tokenizer.json with a\n  relative redirect, and v0.8.4 only followed absolute\n  https:// redirects, so the download always died on the\n  last file after about 55 MB had already arrived.\n- The downloader now follows relative and absolute\n  redirects (HTTPS only), retries with backoff, resumes\n  partial files, restarts a file cleanly on HTTP 416 or a\n  failed file check, and falls back to the hf-mirror.com\n  mirror if Hugging Face keeps failing.\n- If a download still fails, the message now shows the\n  real reason (for example the HTTP code and server)\n  instead of a generic connection warning.\n- Files already downloaded by v0.8.4 are kept and reused,\n  so retrying after this update only fetches what is\n  missing.\n\nInstalls over v0.8.4 keeping login, vault, queue and data.\nDo not uninstall or clear data.\n",
+  "apkAsset": "memora-v0.8.5-release.apk",
   "mandatory": false,
   "minVersionCode": 0,
-  "notes": "AI photo search: describe any picture in your own words (Bangla/Banglish or English) and Memora finds it, fully on-device. One-time 57 MB model download on your tap (Wi-Fi recommended); photos are never uploaded for search. Search box is now simply Ask Memora. Without the model, label/pose/name search still work. Installs over v0.8.3 keeping login, vault and data. Do not uninstall or clear data.",
-  "sha256": "6cfec2dc68a6f607c989c7240f112572f768b688b0853a008a9e0377f6e7f819",
-  "versionCode": 48,
-  "versionName": "0.8.4"
+  "notes": "AI model download fix: v0.8.4 always failed downloading the AI search model because Hugging Face redirects tokenizer.json with a relative address the app would not follow. The downloader now follows relative redirects, retries with resume, restarts cleanly on errors, falls back to a mirror, and shows the real failure reason. Files already downloaded are reused. Installs over v0.8.4 keeping login, vault and data. Do not uninstall or clear data.",
+  "sha256": "567a8cc3e968c0621813b9c3497000e02cdf4bd89aff214148be3c5339d84d25",
+  "versionCode": 49,
+  "versionName": "0.8.5"
 }
